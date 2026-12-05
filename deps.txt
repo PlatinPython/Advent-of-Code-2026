@@ -1,2 +1,4 @@
 containers
 criterion
+parsec
+parsec-numbers
