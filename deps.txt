@@ -1,4 +1,6 @@
+array
 containers
 criterion
+lens
 parsec
 parsec-numbers
