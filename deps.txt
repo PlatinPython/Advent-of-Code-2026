@@ -4,3 +4,4 @@ criterion
 lens
 parsec
 parsec-numbers
+sbv
