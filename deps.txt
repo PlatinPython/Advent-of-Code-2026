@@ -5,3 +5,4 @@ lens
 parsec
 parsec-numbers
 sbv
+split
